@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Looping Image Slider — Array Navigation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="carousel" aria-label="Image carousel">
+  <div class="viewport" id="viewport" tabindex="0"></div>
+
+  <div class="controls">
+    <div class="left-controls">
+      <button class="btn" id="prevBtn" aria-label="Previous slide">◀ Prev</button>
+      <button class="btn" id="nextBtn" aria-label="Next slide">Next ▶</button>
+      <button class="btn" id="playPauseBtn" aria-pressed="false">Play</button>
+      <label style="margin-left:8px;font-size:13px;opacity:.9">Go to
+        <input id="indexInput" class="index-input" type="number" min="1" step="1" value="1" aria-label="Slide number">
+      </label>
+    </div>
+    <div class="dots" id="dots" role="tablist" aria-label="Slide navigation"></div>
+  </div>
+
+  <div class="meta">
+    <div class="caption" id="caption" aria-live="polite"></div>
+    <div id="counter" style="opacity:.85;font-size:13px"></div>
+  </div>
+
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
